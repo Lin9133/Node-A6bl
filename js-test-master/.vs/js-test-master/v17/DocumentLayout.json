@@ -1,0 +1,674 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\shelk\\source\\repos\\js-test-master\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-06\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-06\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-28\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-28\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-29\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-29\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-30\\index.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-30\\index.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-31\\index.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-31\\index.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-32\\App.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-32\\App.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-32\\store.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-32\\store.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-32\\server.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-32\\server.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-32\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-32\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-27\\start.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-27\\start.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-27\\server.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-27\\server.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-27\\index.spec.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-27\\index.spec.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-27\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-27\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-26\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-26\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-25\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-25\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-24\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-24\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-23\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-23\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-22\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-22\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-21\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-21\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-20\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-20\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-19\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-19\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-18\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-18\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-17\\index.spec.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-17\\index.spec.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-17\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-17\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-17\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-17\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-16\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-16\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-15\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-15\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-14\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-14\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-13\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-13\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-11\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-11\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-12\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-12\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-12\\my-project\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-12\\my-project\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-12\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-12\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-10\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-10\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-07\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-07\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-08\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-08\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-09\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-09\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-05\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-05\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shelk\\source\\repos\\js-test-master\\module-02\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:module-02\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d3750d8a-574b-4fb3-b7e2-aa8af40e8231}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-06\\index.js",
+              "RelativeDocumentMoniker": "module-06\\index.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-06\\index.js",
+              "RelativeToolTip": "module-06\\index.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-30T14:14:49.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.jsx",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-32\\App.jsx",
+              "RelativeDocumentMoniker": "module-32\\App.jsx",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-32\\App.jsx",
+              "RelativeToolTip": "module-32\\App.jsx",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAQwIAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-30T14:05:03.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "store.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-32\\store.js",
+              "RelativeDocumentMoniker": "module-32\\store.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-32\\store.js",
+              "RelativeToolTip": "module-32\\store.js",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAEkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-30T14:04:54.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "server.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-32\\server.js",
+              "RelativeDocumentMoniker": "module-32\\server.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-32\\server.js",
+              "RelativeToolTip": "module-32\\server.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-30T14:03:30.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-32\\README.md",
+              "RelativeDocumentMoniker": "module-32\\README.md",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-32\\README.md",
+              "RelativeToolTip": "module-32\\README.md",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-05-29T07:32:43.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "index.jsx",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-31\\index.jsx",
+              "RelativeDocumentMoniker": "module-31\\index.jsx",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-31\\index.jsx",
+              "RelativeToolTip": "module-31\\index.jsx",
+              "ViewState": "AgIAACUAAAAAAAAAAAAcwFgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-29T07:31:01.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "index.jsx",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-30\\index.jsx",
+              "RelativeDocumentMoniker": "module-30\\index.jsx",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-30\\index.jsx",
+              "RelativeToolTip": "module-30\\index.jsx",
+              "ViewState": "AgIAACAAAAAAAAAAAAAQwCsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-29T07:30:53.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-29\\index.js",
+              "RelativeDocumentMoniker": "module-29\\index.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-29\\index.js",
+              "RelativeToolTip": "module-29\\index.js",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAQwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:30:46.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-28\\index.js",
+              "RelativeDocumentMoniker": "module-28\\index.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-28\\index.js",
+              "RelativeToolTip": "module-28\\index.js",
+              "ViewState": "AgIAADEAAAAAAAAAAAAgwEwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:30:38.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "start.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-27\\start.js",
+              "RelativeDocumentMoniker": "module-27\\start.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-27\\start.js",
+              "RelativeToolTip": "module-27\\start.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:28:42.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "server.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-27\\server.js",
+              "RelativeDocumentMoniker": "module-27\\server.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-27\\server.js",
+              "RelativeToolTip": "module-27\\server.js",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAcwGQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:28:18.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "index.spec.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-27\\index.spec.js",
+              "RelativeDocumentMoniker": "module-27\\index.spec.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-27\\index.spec.js",
+              "RelativeToolTip": "module-27\\index.spec.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:28:16.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "app.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-27\\app.js",
+              "RelativeDocumentMoniker": "module-27\\app.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-27\\app.js",
+              "RelativeToolTip": "module-27\\app.js",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAcwG0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:28:08.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-26\\index.js",
+              "RelativeDocumentMoniker": "module-26\\index.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-26\\index.js",
+              "RelativeToolTip": "module-26\\index.js",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAcwGYAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:28:01.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-25\\index.js",
+              "RelativeDocumentMoniker": "module-25\\index.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-25\\index.js",
+              "RelativeToolTip": "module-25\\index.js",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAcwGYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:27:39.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-24\\index.js",
+              "RelativeDocumentMoniker": "module-24\\index.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-24\\index.js",
+              "RelativeToolTip": "module-24\\index.js",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAcwHEAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:27:35.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-23\\index.js",
+              "RelativeDocumentMoniker": "module-23\\index.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-23\\index.js",
+              "RelativeToolTip": "module-23\\index.js",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAcwCsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:27:28.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-22\\index.js",
+              "RelativeDocumentMoniker": "module-22\\index.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-22\\index.js",
+              "RelativeToolTip": "module-22\\index.js",
+              "ViewState": "AgIAACcAAAAAAAAAAAAcwDoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:26:48.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-21\\index.js",
+              "RelativeDocumentMoniker": "module-21\\index.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-21\\index.js",
+              "RelativeToolTip": "module-21\\index.js",
+              "ViewState": "AgIAACUAAAAAAAAAAAAcwEIAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:26:32.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-20\\index.js",
+              "RelativeDocumentMoniker": "module-20\\index.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-20\\index.js",
+              "RelativeToolTip": "module-20\\index.js",
+              "ViewState": "AgIAACIAAAAAAAAAAAAcwD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:26:27.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-19\\index.js",
+              "RelativeDocumentMoniker": "module-19\\index.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-19\\index.js",
+              "RelativeToolTip": "module-19\\index.js",
+              "ViewState": "AgIAADIAAAAAAAAAAAAcwE8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:26:18.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-18\\index.js",
+              "RelativeDocumentMoniker": "module-18\\index.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-18\\index.js",
+              "RelativeToolTip": "module-18\\index.js",
+              "ViewState": "AgIAADIAAAAAAAAAAAAmwDsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:25:59.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "index.spec.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-17\\index.spec.js",
+              "RelativeDocumentMoniker": "module-17\\index.spec.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-17\\index.spec.js",
+              "RelativeToolTip": "module-17\\index.spec.js",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:25:53.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-17\\index.html",
+              "RelativeDocumentMoniker": "module-17\\index.html",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-17\\index.html",
+              "RelativeToolTip": "module-17\\index.html",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAmwGUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-05-29T07:25:37.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-17\\index.js",
+              "RelativeDocumentMoniker": "module-17\\index.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-17\\index.js",
+              "RelativeToolTip": "module-17\\index.js",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAswB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:25:31.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-16\\index.js",
+              "RelativeDocumentMoniker": "module-16\\index.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-16\\index.js",
+              "RelativeToolTip": "module-16\\index.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:25:21.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-15\\index.js",
+              "RelativeDocumentMoniker": "module-15\\index.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-15\\index.js",
+              "RelativeToolTip": "module-15\\index.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:25:07.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-14\\index.js",
+              "RelativeDocumentMoniker": "module-14\\index.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-14\\index.js",
+              "RelativeToolTip": "module-14\\index.js",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAswCIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:24:58.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-13\\index.js",
+              "RelativeDocumentMoniker": "module-13\\index.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-13\\index.js",
+              "RelativeToolTip": "module-13\\index.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswBQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:24:45.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-11\\index.js",
+              "RelativeDocumentMoniker": "module-11\\index.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-11\\index.js",
+              "RelativeToolTip": "module-11\\index.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:24:37.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-12\\my-project\\index.js",
+              "RelativeDocumentMoniker": "module-12\\my-project\\index.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-12\\my-project\\index.js",
+              "RelativeToolTip": "module-12\\my-project\\index.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:09:09.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-12\\README.md",
+              "RelativeDocumentMoniker": "module-12\\README.md",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-12\\README.md",
+              "RelativeToolTip": "module-12\\README.md",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAG8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-05-29T07:05:29.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-12\\index.js",
+              "RelativeDocumentMoniker": "module-12\\index.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-12\\index.js",
+              "RelativeToolTip": "module-12\\index.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:05:12.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-10\\index.js",
+              "RelativeDocumentMoniker": "module-10\\index.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-10\\index.js",
+              "RelativeToolTip": "module-10\\index.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwB8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:04:14.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-09\\index.js",
+              "RelativeDocumentMoniker": "module-09\\index.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-09\\index.js",
+              "RelativeToolTip": "module-09\\index.js",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAwDEAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:04:07.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-08\\index.js",
+              "RelativeDocumentMoniker": "module-08\\index.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-08\\index.js",
+              "RelativeToolTip": "module-08\\index.js",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwDMAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:04:00.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-07\\index.js",
+              "RelativeDocumentMoniker": "module-07\\index.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-07\\index.js",
+              "RelativeToolTip": "module-07\\index.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwB8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:03:37.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-05-29T07:02:48.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-05\\index.js",
+              "RelativeDocumentMoniker": "module-05\\index.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-05\\index.js",
+              "RelativeToolTip": "module-05\\index.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:02:04.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-02\\index.js",
+              "RelativeDocumentMoniker": "module-02\\index.js",
+              "ToolTip": "C:\\Users\\shelk\\source\\repos\\js-test-master\\module-02\\index.js",
+              "RelativeToolTip": "module-02\\index.js",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-29T07:01:51.125Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
